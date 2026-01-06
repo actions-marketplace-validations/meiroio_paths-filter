@@ -1,6 +1,6 @@
-name: 'GYlove1994 Paths Changes Filter'
+name: 'Meiro Paths Filter'
 description: 'Execute your workflow steps only if relevant files are modified.'
-author: 'Michal Dorner <dorner.michal@gmail.com>'
+author: 'Meiro'
 inputs:
   token:
     description: 'GitHub Access Token'
