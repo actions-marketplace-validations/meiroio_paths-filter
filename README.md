@@ -1,20 +1,22 @@
 # Paths Changes Filter
 
-This is a fork of [dorny/paths-filter](https://github.com/dorny/paths-filter)
+> **Fork of [dorny/paths-filter](https://github.com/dorny/paths-filter)** with additional features.
 
-## !!!!!!!!!!!!Important!!!!!!!!!!!!
+## Installation
 
-Please use `gylove1994/paths-filter@v2`.
+```yaml
+- uses: meiroio/paths-filter@v2
+```
 
-## What's Changed
+## What's New
 
-We add some new features to the original project, such as:
+This fork adds:
 
-- Support ignore file and paths by using `ignore` option in [picomatch](https://github.com/micromatch/picomatch)
+- **Ignore patterns**: Exclude files from matching using the `ignore` option (powered by [picomatch](https://github.com/micromatch/picomatch))
 
 ## Usage
 
-A example of usage is as follows:
+Example configuration:
 
 ```yaml
 jobs:
@@ -25,7 +27,7 @@ jobs:
       run-all: ${{ steps.filter.outputs.all }}
     steps:
       - uses: actions/checkout@v4
-      - uses: gylove1994/paths-filter@v2
+      - uses: meiroio/paths-filter@v2
         id: filter
         with:
           filters: |
